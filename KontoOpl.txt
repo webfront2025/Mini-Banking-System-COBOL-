@@ -1,0 +1,4 @@
+10001     K1        Løn      000250075DKK
+10001     K2        Opsparing001000000DKK
+10002     K3        Erhverv  000050000EUR
+

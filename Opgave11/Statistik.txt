@@ -1,0 +1,73 @@
+1. Top 3 kunder med hoejeste saldo:
+ID: 150401-2668     Name: Søren Jensen                  Saldo:   1,631,226.00 DKK
+ID: 250157-8044     Name: Søren Christensen             Saldo:   1,493,782.00 DKK
+ID: 050669-5810     Name: Søren Jensen                  Saldo:   1,349,315.00 DKK
+
+2. Maanedsvis statistik:
+Month 00001 Ind (DKK):     570,704.91
+Month 00002 Ind (DKK):  93,549,244.42
+Month 00003 Ind (DKK):   3,690,699.80
+Month 00004 Ind (DKK):   5,460,797.46
+Month 00005 Ind (DKK):  15,116,400.00
+Month 00006 Ind (DKK):   3,072,024.57
+Month 00007 Ind (DKK):   2,465,092.00
+Month 00008 Ind (DKK):   4,106,152.81
+Month 00009 Ind (DKK):   5,016,669.43
+Month 00010 Ind (DKK):   5,570,888.75
+Month 00011 Ind (DKK):   5,060,387.62
+Month 00012 Ind (DKK):   2,864,419.21
+
+3. Statistik for butikker:
+Tankstation          Antal: 0000287
+Blomsterhandler      Antal: 0000288
+Boghandel            Antal: 0000281
+Fitnesscenter        Antal: 0000297
+Bageri               Antal: 0000287
+Apotek               Antal: 0000279
+   Tøjbutik         Antal: 0000329
+    Blomsterhandler  Antal: 0000018
+   Café             Antal: 0000304
+   Møbelbutik       Antal: 0000304
+    Tankstation      Antal: 0000019
+    Apotek           Antal: 0000030
+    Bageri           Antal: 0000019
+Supermarked          Antal: 0000288
+Biograf              Antal: 0000307
+Elektronikbutik      Antal: 0000328
+Restaurant           Antal: 0000309
+    Biograf          Antal: 0000023
+    Elektronikbutik  Antal: 0000017
+    Supermarked      Antal: 0000024
+    Restaurant       Antal: 0000013
+    Fitnesscenter    Antal: 0000015
+    Boghandel        Antal: 0000032
+
+4. Top 5 butikker (Omsaetning):
+Elektronikbutik      DKK:  69,403,941.81
+Restaurant           DKK:  65,309,184.13
+Biograf              DKK:  64,472,435.28
+Blomsterhandler      DKK:  63,786,840.07
+Tankstation          DKK:  62,530,564.96
+
+Del 2.1: Most Frequent type per month:
+Month 00002: Overfoersel
+Month 00006: Udbetaling
+Month 00008: Udbetaling
+Month 00009: Udbetaling
+Month 00010: Udbetaling
+Month 00011: Udbetaling
+
+Del 2.2: Visualization (Currency Breakdown):
+Maaned    USD (in DKK)      EUR (in DKK)      DKK (only)
+Month 00001      351,865.72      717,221.79    1,619,897.99
+Month 00002    1,003,478.91      781,294.60    2,127,326.37
+Month 00003      771,445.47      718,026.39      262,290.58
+Month 00004      719,190.39      518,222.37      401,976.12
+Month 00005      179,658.12    2,205,413.55      868,618.07
+Month 00006      951,785.54    1,747,617.73    1,198,114.68
+Month 00007    1,258,675.81      199,582.90    1,034,604.84
+Month 00008      105,731.06      646,084.97      625,633.46
+Month 00009      599,333.22      525,327.24      244,002.44
+Month 00010      891,020.40    1,072,139.96      270,141.31
+Month 00011    1,495,427.92      778,728.03      379,401.11
+Month 00012      175,133.76      249,518.12    2,915,371.80

@@ -1,0 +1,200 @@
+S173 Lucas Rodriguez     Anita               Alicia Smith        John                Mickey              Mikael              1977-10-03DE
+S135 Lucas Rodriguez     Johnny Smith        -                   -                   -                   -                   1982-09-29IT
+S121 Emma Olson          John Smith          -                   -                   -                   -                   1992-03-22US
+S094 John Smith          John                A. Jensen           -                   -                   -                   1982-09-29FR
+S145 Lucas Rodriguez     J. Doe              Anita               John                -                   -                   1978-11-11DK
+S043 Anne J.             Annie J.            -                   -                   -                   -                   1980-05-15GB
+S106 Lucas Rodriguez     A.S.                Jon D.              -                   -                   -                   1995-07-14CA
+S123 Sophia Davis        Jonathan Doe        A.S.                Anita               -                   -                   1977-10-03GB
+S198 Jacob Hall          Anne J.             A. Jensen           John Smith          -                   -                   1990-07-15FR
+S070 James White         Smith J.            Alice S.            Anne J.             Anita               John S.             1995-07-14CA
+S192 Mia Lewis           Smith J.            Mickey              -                   -                   -                   1990-07-15GB
+S043 Grace Walker        A.S.                Mickey              Alice S.            John S.             -                   1975-11-02SE
+S085 Lucas Rodriguez     Mike                Mickey              Anne J.             John                -                   1995-07-14GB
+S182 Jonathan Doe        Jonathan Doe        John Smith          A. Jensen           Ali Smith           Anita               1980-05-15IT
+S173 Alexander Wilson    Jon D.              Mickey              Anne J.             Alice S.            -                   1988-01-10SE
+S175 James White         A.S.                Mikael              -                   -                   -                   1965-04-12CA
+S193 William Brown       J.S.                Alicia Smith        J. Doe              Anne J.             -                   1990-07-15FR
+S154 Lucas Miller        M.N.                Smith J.            A.S.                -                   -                   1980-05-15DE
+S056 Daniel Martin       Anita               -                   -                   -                   -                   1985-06-18NO
+S155 Sara H.             John Smith          Anita               Jonathan Doe        -                   -                   1985-06-18ES
+S195 Amelia Thomas       Johnny              M.N.                Mickey              -                   -                   1990-07-15CA
+S096 James White         John                Anna                Michael N.          J.S.                Mikael              1985-06-18SE
+S087 Mia Lewis           Lisa Smith          Anita               Mikael              Annie J.            -                   1975-11-02NO
+S134 Lucas Rodriguez     Smith J.            Lisa Smith          Johnny              -                   -                   1980-05-15FR
+S080 Grace Walker        Anna                Ali Smith           Michael N.          A. Jensen           Mikael              1977-10-03SE
+S146 Isabella Clark      Lisa Smith          -                   -                   -                   -                   1995-07-14NO
+S060 Anne J.             A.S.                Mikael              Anne J.             -                   -                   1977-10-03NO
+S093 Emma Olson          John                -                   -                   -                   -                   1977-10-03US
+S094 James White         A.S.                J. Doe              A. Jensen           Annie J.            Jonathan Doe        1990-07-15SE
+S038 Lucas Miller        John Smith          Mike                -                   -                   -                   1985-06-18DE
+S102 Sophia Davis        Johnny              John                -                   -                   -                   1965-04-12SE
+S096 Daniel Martin       Johnny Smith        John                Lisa Smith          Jon D.              -                   1965-04-12SE
+S140 Olivia Johnson      J.S.                Anita               John Smith          -                   -                   1965-04-12ES
+S141 Alicia Smith        John Smith          Mike                John                Lisa Smith          -                   1992-03-22IT
+S194 Sara H.             Mikael              Mickey              -                   -                   -                   1978-11-11ES
+S051 Mia Lewis           Anne J.             -                   -                   -                   -                   1990-07-15NO
+S116 Tom Anderson        Anna                Michael N.          Annie J.            Mike                -                   1990-07-15NO
+S029 James White         John                -                   -                   -                   -                   1992-03-22IT
+S133 Amelia Thomas       J.S.                Mikael              Anne J.             Lisa Smith          Anna                1995-07-14FR
+S165 Alicia Smith        A.S.                Johnny              Anna                Alice S.            -                   1977-10-03CA
+S135 Emily Harris        Annie J.            John S.             M.N.                -                   -                   1982-09-29DE
+S158 Emily Harris        Jon D.              Alice S.            Lisa Smith          Ali Smith           -                   1975-11-02SE
+S064 Alexander Wilson    Lisa Smith          Mickey              Alicia Smith        Alice S.            M.N.                1990-07-15CA
+S151 Emily Harris        M.N.                Alicia Smith        Lisa Smith          A.S.                -                   1965-04-12DK
+S158 Jacob Hall          Alice S.            J. Doe              Smith J.            Ali Smith           M.N.                1978-11-11DE
+S063 Emma Olson          John S.             Johnny              J. Doe              Anne J.             -                   1995-07-14US
+S073 Lucas Rodriguez     Anita               Annie J.            Anna                A.S.                -                   1992-03-22SE
+S025 Amelia Thomas       Alicia Smith        Smith J.            -                   -                   -                   1990-07-15NO
+S031 Lucas Miller        Annie J.            -                   -                   -                   -                   1995-07-14DE
+S095 Amelia Thomas       J.S.                Mikael              Smith J.            -                   -                   1975-11-02ES
+S005 Lucas Rodriguez     J. Doe              A.S.                Anne J.             J.S.                -                   1992-03-22CA
+S178 Alicia Smith        Mike                Jon D.              -                   -                   -                   1965-04-12CA
+S049 Jacob Hall          J. Doe              Annie J.            J.S.                Anita               -                   1985-06-18SE
+S113 William Brown       John Smith          -                   -                   -                   -                   1985-06-18GB
+S008 Alicia Smith        Mike                Mickey              Anna                John S.             Smith J.            1990-07-15SE
+S103 Emma Olson          Annie J.            J.S.                Ali Smith           Mickey              -                   1992-03-22NO
+S056 Anne J.             Alicia Smith        A. Jensen           Alice S.            Anna                -                   1977-10-03NO
+S055 Alicia Smith        Mike                Annie J.            A. Jensen           -                   -                   1980-05-15FR
+S161 Jacob Hall          Mickey              Anna                A. Jensen           Annie J.            Anne J.             1992-03-22SE
+S199 Amelia Thomas       Johnny              M.N.                -                   -                   -                   1980-05-15CA
+S176 Jacob Hall          A. Jensen           John Smith          -                   -                   -                   1993-02-25IT
+S125 Isabella Clark      A.S.                Jon D.              Alicia Smith        M.N.                -                   1988-01-10US
+S114 Olivia Johnson      Michael N.          John                -                   -                   -                   1985-06-18FR
+S153 Daniel Martin       Alice S.            John S.             Jon D.              Smith J.            -                   1995-07-14DK
+S011 Benjamin Moore      Ali Smith           A.S.                Jonathan Doe        -                   -                   1995-07-14IT
+S079 Daniel Martin       J.S.                Anne J.             Anna                Mickey              Ali Smith           1992-03-22DK
+S186 Mia Lewis           John S.             A.S.                -                   -                   -                   1985-06-18US
+S124 Grace Walker        M.N.                Johnny Smith        Annie J.            John S.             Anne J.             1975-11-02SE
+S115 Lucas Rodriguez     Anne J.             Jonathan Doe        Michael N.          -                   -                   1995-07-14DK
+S046 Jonathan Doe        Johnny              Annie J.            Johnny Smith        -                   -                   1992-03-22ES
+S165 Tom Anderson        Johnny Smith        Alicia Smith        -                   -                   -                   1975-11-02CA
+S150 Jacob Hall          Michael N.          -                   -                   -                   -                   1993-02-25FR
+S139 Isabella Clark      A.S.                Mike                John Smith          -                   -                   1995-07-14IT
+S002 Daniel Martin       John S.             John Smith          Anna                J.S.                A.S.                1977-10-03CA
+S045 Tom Anderson        A. Jensen           Johnny              Anna                J.S.                M.N.                1978-11-11GB
+S073 Tom Anderson        Alice S.            Michael N.          John S.             John                M.N.                1978-11-11IT
+S072 John Smith          A.S.                Mikael              Michael N.          -                   -                   1980-05-15FR
+S118 Mia Lewis           Anne J.             Jonathan Doe        Johnny              Alicia Smith        -                   1977-10-03ES
+S193 Michael Nilsen      J. Doe              -                   -                   -                   -                   1977-10-03ES
+S031 Olivia Johnson      Smith J.            Anita               Annie J.            -                   -                   1990-07-15NO
+S155 Isabella Clark      Alicia Smith        Jon D.              -                   -                   -                   1982-09-29NO
+S090 Michael Nilsen      Mikael              Ali Smith           Jon D.              -                   -                   1995-07-14GB
+S103 Lucas Rodriguez     Johnny Smith        Alice S.            M.N.                Mike                -                   1988-01-10SE
+S115 Michael Nilsen      A.S.                J. Doe              M.N.                Ali Smith           Alice S.            1995-07-14DK
+S009 Isabella Clark      J.S.                J. Doe              Annie J.            Johnny              -                   1988-01-10ES
+S173 Daniel Martin       Mickey              Ali Smith           John                Alicia Smith        Anita               1990-07-15ES
+S200 Jacob Hall          Jonathan Doe        Mike                Anne J.             Lisa Smith          John S.             1993-02-25DK
+S046 Sara H.             J.S.                A.S.                -                   -                   -                   1982-09-29IT
+S004 Olivia Johnson      Alice S.            Anna                Johnny Smith        -                   -                   1977-10-03NO
+S168 Grace Walker        Ali Smith           Michael N.          Mikael              John S.             Alicia Smith        1993-02-25SE
+S073 Benjamin Moore      Mickey              John                Anita               -                   -                   1975-11-02DE
+S110 Grace Walker        Alice S.            Lisa Smith          Michael N.          -                   -                   1988-01-10IT
+S072 Emily Harris        Johnny Smith        Lisa Smith          -                   -                   -                   1993-02-25GB
+S041 Emily Harris        Alice S.            Alicia Smith        Anna                Mike                A. Jensen           1995-07-14DE
+S173 Daniel Martin       Ali Smith           J. Doe              Anna                Jon D.              Lisa Smith          1992-03-22SE
+S188 Benjamin Moore      J.S.                Johnny              Smith J.            Mikael              -                   1992-03-22ES
+S024 William Brown       Anita               Anne J.             Annie J.            -                   -                   1965-04-12ES
+S168 Tom Anderson        Ali Smith           J.S.                Anna                A.S.                Jonathan Doe        1995-07-14SE
+S100 Tom Anderson        Lisa Smith          -                   -                   -                   -                   1978-11-11GB
+S051 Charlotte Taylor    Jonathan Doe        Ali Smith           -                   -                   -                   1992-03-22SE
+S196 Jonathan Doe        John Smith          -                   -                   -                   -                   1995-07-14IT
+S075 Charlotte Taylor    Alicia Smith        -                   -                   -                   -                   1992-03-22DE
+S160 Alexander Wilson    John                Johnny              -                   -                   -                   1995-07-14DK
+S161 Isabella Clark      Mike                -                   -                   -                   -                   1980-05-15DK
+S061 Emily Harris        Lisa Smith          -                   -                   -                   -                   1978-11-11ES
+S082 Charlotte Taylor    Mike                -                   -                   -                   -                   1990-07-15CA
+S143 Daniel Martin       Alicia Smith        Anne J.             Anita               Michael N.          -                   1980-05-15ES
+S028 Sara H.             Alice S.            Jonathan Doe        John Smith          John                -                   1985-06-18CA
+S151 Amelia Thomas       Ali Smith           Mikael              Jonathan Doe        John S.             Smith J.            1978-11-11NO
+S198 Emma Olson          Mike                Jonathan Doe        Smith J.            -                   -                   1982-09-29CA
+S045 Jacob Hall          Lisa Smith          Johnny              -                   -                   -                   1995-07-14SE
+S173 Jonathan Doe        Annie J.            A.S.                Anna                -                   -                   1990-07-15US
+S077 William Brown       J. Doe              -                   -                   -                   -                   1985-06-18IT
+S014 Anne J.             Michael N.          J.S.                Ali Smith           A.S.                Jon D.              1965-04-12SE
+S077 Benjamin Moore      Anne J.             A.S.                Anita               -                   -                   1988-01-10DK
+S036 Grace Walker        J. Doe              -                   -                   -                   -                   1993-02-25IT
+S050 James White         Ali Smith           Lisa Smith          -                   -                   -                   1993-02-25NO
+S141 Sara H.             Johnny Smith        Anita               J.S.                -                   -                   1985-06-18IT
+S111 Michael Nilsen      A.S.                J.S.                -                   -                   -                   1977-10-03NO
+S114 William Brown       Michael N.          Lisa Smith          Anna                Mikael              -                   1980-05-15CA
+S021 William Brown       A.S.                -                   -                   -                   -                   1993-02-25FR
+S082 Charlotte Taylor    Anne J.             Smith J.            -                   -                   -                   1985-06-18CA
+S041 Charlotte Taylor    Johnny              Alicia Smith        J.S.                Michael N.          -                   1985-06-18GB
+S030 Sara H.             Mike                Anna                Lisa Smith          M.N.                -                   1985-06-18DE
+S177 Sophia Davis        Anna                Anne J.             Jon D.              John Smith          -                   1982-09-29CA
+S052 Amelia Thomas       Lisa Smith          J.S.                -                   -                   -                   1982-09-29IT
+S123 Emily Harris        Jonathan Doe        M.N.                Johnny Smith        Mikael              -                   1985-06-18CA
+S038 Benjamin Moore      Smith J.            Ali Smith           John S.             Anita               -                   1992-03-22ES
+S040 Benjamin Moore      Alicia Smith        Anita               A. Jensen           J. Doe              -                   1977-10-03DK
+S028 Mia Lewis           Annie J.            J.S.                Alicia Smith        M.N.                -                   1988-01-10GB
+S102 Emily Harris        Mickey              -                   -                   -                   -                   1978-11-11FR
+S116 Anne J.             Anita               Jon D.              Annie J.            -                   -                   1965-04-12ES
+S126 Sara H.             M.N.                Annie J.            -                   -                   -                   1995-07-14DK
+S029 Michael Nilsen      Mike                Mickey              Ali Smith           -                   -                   1975-11-02NO
+S026 Charlotte Taylor    Annie J.            Alice S.            Anna                -                   -                   1985-06-18ES
+S055 Tom Anderson        Mike                Alicia Smith        -                   -                   -                   1975-11-02GB
+S131 Jonathan Doe        Mickey              Johnny Smith        -                   -                   -                   1993-02-25ES
+S005 Anne J.             Mickey              Alicia Smith        A.S.                Jonathan Doe        Mike                1992-03-22FR
+S022 Charlotte Taylor    John Smith          -                   -                   -                   -                   1978-11-11CA
+S124 William Brown       Jon D.              -                   -                   -                   -                   1985-06-18US
+S086 Olivia Johnson      M.N.                John                Johnny Smith        J. Doe              Alicia Smith        1982-09-29SE
+S032 Michael Nilsen      Jonathan Doe        John Smith          J.S.                Anna                -                   1992-03-22SE
+S178 Olivia Johnson      Ali Smith           Anita               Alicia Smith        -                   -                   1993-02-25GB
+S026 Charlotte Taylor    J.S.                Jonathan Doe        Anna                A. Jensen           -                   1995-07-14DK
+S098 Benjamin Moore      Johnny Smith        Jonathan Doe        Anne J.             Johnny              Mikael              1978-11-11DE
+S005 Emma Olson          John                Anita               Michael N.          Ali Smith           Johnny              1978-11-11US
+S151 Sara H.             M.N.                Michael N.          Alice S.            -                   -                   1993-02-25FR
+S134 Emma Olson          John Smith          John S.             -                   -                   -                   1982-09-29DE
+S035 Alexander Wilson    Anne J.             -                   -                   -                   -                   1985-06-18ES
+S108 Isabella Clark      Jonathan Doe        Alicia Smith        -                   -                   -                   1965-04-12DE
+S157 Sophia Davis        Mike                M.N.                -                   -                   -                   1965-04-12ES
+S120 Grace Walker        Michael N.          Alice S.            A. Jensen           Mickey              -                   1980-05-15CA
+S059 Isabella Clark      Anna                -                   -                   -                   -                   1990-07-15DK
+S004 Anne J.             J.S.                J. Doe              -                   -                   -                   1990-07-15FR
+S100 Alexander Wilson    Annie J.            Smith J.            J. Doe              Jonathan Doe        Anna                1982-09-29ES
+S176 Mia Lewis           Michael N.          Smith J.            Anna                -                   -                   1988-01-10US
+S011 Tom Anderson        John S.             Mickey              -                   -                   -                   1977-10-03CA
+S116 Sophia Davis        John                Michael N.          A. Jensen           -                   -                   1992-03-22CA
+S121 Emily Harris        Anna                A.S.                John                Anita               Annie J.            1988-01-10FR
+S140 Tom Anderson        Lisa Smith          A.S.                Michael N.          John S.             -                   1995-07-14GB
+S153 Amelia Thomas       Mike                -                   -                   -                   -                   1977-10-03ES
+S038 Isabella Clark      J.S.                -                   -                   -                   -                   1977-10-03FR
+S200 Sophia Davis        Lisa Smith          John                Ali Smith           Michael N.          John Smith          1995-07-14ES
+S141 Lucas Miller        Alice S.            Anna                -                   -                   -                   1995-07-14ES
+S189 Mia Lewis           Mikael              John                Annie J.            -                   -                   1985-06-18DE
+S048 Emily Harris        John                Johnny Smith        -                   -                   -                   1985-06-18GB
+S083 Lucas Miller        Annie J.            Johnny              -                   -                   -                   1980-05-15IT
+S078 Lucas Miller        Jonathan Doe        Mike                Anita               -                   -                   1980-05-15US
+S083 Alexander Wilson    A.S.                J.S.                -                   -                   -                   1993-02-25IT
+S011 Lucas Rodriguez     J.S.                -                   -                   -                   -                   1992-03-22ES
+S130 Mia Lewis           Johnny Smith        John S.             J. Doe              -                   -                   1977-10-03SE
+S175 Amelia Thomas       Johnny Smith        J.S.                Alice S.            Anne J.             -                   1982-09-29IT
+S047 Grace Walker        John Smith          Annie J.            Anna                -                   -                   1965-04-12CA
+S071 Emma Olson          Mikael              J. Doe              -                   -                   -                   1965-04-12DK
+S062 Alicia Smith        Smith J.            -                   -                   -                   -                   1988-01-10NO
+S182 Mia Lewis           Annie J.            Mikael              Mickey              A.S.                -                   1965-04-12NO
+S113 Jonathan Doe        Anita               J.S.                Lisa Smith          -                   -                   1995-07-14DE
+S148 Alexander Wilson    Mikael              Annie J.            John Smith          -                   -                   1993-02-25SE
+S190 Lucas Miller        Smith J.            A.S.                -                   -                   -                   1993-02-25CA
+S116 Emma Olson          M.N.                John                -                   -                   -                   1980-05-15DK
+S053 Emma Olson          John S.             Mikael              Johnny              -                   -                   1965-04-12DK
+S017 Olivia Johnson      J. Doe              -                   -                   -                   -                   1965-04-12FR
+S028 Mia Lewis           Jonathan Doe        -                   -                   -                   -                   1992-03-22SE
+S085 Jacob Hall          Alicia Smith        Mikael              Johnny              Mike                -                   1988-01-10DK
+S040 Benjamin Moore      Mike                -                   -                   -                   -                   1982-09-29DE
+S089 Lucas Rodriguez     Annie J.            Michael N.          -                   -                   -                   1975-11-02NO
+S167 Emily Harris        Alicia Smith        Jon D.              -                   -                   -                   1992-03-22SE
+S080 Alicia Smith        Anne J.             John                Jon D.              Lisa Smith          -                   1990-07-15US
+S195 Isabella Clark      Alicia Smith        -                   -                   -                   -                   1977-10-03DK
+S096 Charlotte Taylor    Jon D.              -                   -                   -                   -                   1980-05-15DK
+S010 John Smith          Anita               Mickey              Anna                -                   -                   1977-10-03DE
+S071 Isabella Clark      Anne J.             A. Jensen           -                   -                   -                   1992-03-22US
+S172 Grace Walker        Lisa Smith          J.S.                Jonathan Doe        John Smith          Mikael              1978-11-11CA
+S068 Charlotte Taylor    Anne J.             -                   -                   -                   -                   1993-02-25FR
+S177 Olivia Johnson      Lisa Smith          Annie J.            -                   -                   -                   1975-11-02ES
+S118 Emma Olson          Lisa Smith          -                   -                   -                   -                   1995-07-14DE
+S109 Sara H.             Smith J.            J.S.                -                   -                   -                   1965-04-12US
+S121 Charlotte Taylor    Annie J.            Anne J.             Alicia Smith        Ali Smith           -                   1992-03-22CA
+S129 Isabella Clark      Johnny Smith        Anita               Alice S.            Mickey              -                   1992-03-22IT
+S061 Michael Nilsen      Michael N.          Anita               Mike                M.N.                J.S.                1980-05-15ES
